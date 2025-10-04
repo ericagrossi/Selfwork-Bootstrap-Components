@@ -1,0 +1,68 @@
+*{
+  font-family: "Karma", serif;
+}
+header{
+    height: 100vh;
+    background-image:linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.3)), url(./media/sfondo-titolo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.titolo-custom{
+    font-size: 10vh;
+}
+.titoloarticolo{
+    font-weight: 600;
+}
+.img-custom{
+    width: 30vh;
+    height: 355px;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px;
+}
+article{
+    margin: 6vh;
+}
+.list-custom{
+    list-style-type: none;
+}
+@media screen and (max-width: 600px) {
+    header{
+        margin-top: 7vh;
+        height: 20vh;
+        background-position: center;
+    }
+    .titolo-custom{
+        font-size: 30px;
+    }
+    .titolosecondario-custom{
+        font-size: 15px;
+    }
+    .iscrizione-custom{
+        width: 90%;
+    }
+    .text-iscrizione{
+        font-size: 17px; 
+    }
+    .img-list{
+        margin: 5px;
+    }
+}
+@media screen and (min-width: 600px) and (max-width: 1100px){
+    header{
+        background-position: center;
+        background-size: contain;
+        height: 36vh;
+        margin-top: 10vh;
+    }
+    .titolo-custom{
+        font-size: 50px;
+    }
+    .titolosecondario-custom{
+        font-size: 30px;
+    }
+    article{
+        margin-left: 15vh;
+        margin-right: 15vh;
+    }
+    
+}
